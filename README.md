@@ -1,4 +1,4 @@
-# Data structure and Algorithm (DSA With c)
+# Data structure & Algorithm (DSA With C)
 Hello,
 <br>
 It's me uttam kumar
